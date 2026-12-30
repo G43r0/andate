@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Andate</title>
+<meta name="description" content="Una porta chiusa. Si apre con una parola.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Andate">
+<meta property="og:description" content="Una porta chiusa. Si apre con una parola.">
+<meta property="og:url" content="https://g43r0.github.io/andate/">
+<meta property="og:image" content="https://g43r0.github.io/andate/copertina.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="theme-color" content="#1b1512">
+<link rel="icon" type="image/png" href="icona.png">
+<link rel="stylesheet" href="stile.css">
+<link rel="stylesheet" href="porta.css">
+</head>
+<body class="alla-porta">
+<canvas id="tela" tabindex="0" role="img"></canvas>
+<header id="testa"><h1 id="titolo"></h1></header>
+<div id="attesa"></div>
+<p id="avviso" role="status" hidden></p>
+<p id="aiuto"></p>
+<footer id="margine"><nav id="fila" aria-label="Gli oggetti trovati"></nav></footer>
+<button id="veste" class="tondo" type="button" title="Guardalo disegnato" aria-label="Guardalo disegnato" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4"/><path d="M12 3.6v16.8M12 6.6 5.1 13.5M12 10.2 6.6 15.6M12 13.8 8.6 17.2M12 17.4 10.7 18.7"/><path class="pieno" d="M12 3.6a8.4 8.4 0 0 1 0 16.8z"/></svg></button>
+<button id="casa" class="tondo" type="button" title="Rimettilo a posto" aria-label="Rimettilo a posto"><svg viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5M4.2 4.2v4.3h4.3"/></svg></button>
+<section id="porta" aria-label="La porta">
+  <canvas id="soglia" aria-hidden="true"></canvas>
+  <form id="detta" autocomplete="off">
+    <label for="parola">Scrivete la parola</label>
+    <input id="parola" type="text" maxlength="40" autocapitalize="none" autocorrect="off" autocomplete="off" spellcheck="false" enterkeyhint="go">
+    <button id="apri" type="submit">Apri</button>
+  </form>
+  <p id="risposta" role="status"></p>
+  <button id="torna" type="button" hidden>Torna agli oggetti</button>
+</section>
+<script>const ELENCO = [];</script>
+<script src="porta.js"></script>
+<script src="ombre.js"></script>
+<script src="visore.js"></script>
+<script>VISORE_PRONTO();</script>
+</body>
+</html>
